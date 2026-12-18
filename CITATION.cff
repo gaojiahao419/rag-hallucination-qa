@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "基于检索增强生成的大模型幻觉抑制研究"
+abstract: >-
+  第七届中国人工智能大赛·大模型幻觉挑战赛（技术赛）参赛方案：
+  Qwen3-8B + vLLM + 按需检索增强的问答系统，包含题型分流、查询改写、
+  证据约束、思考模式调度、三层输出护栏与超时/落盘等工程可靠性设计。
+type: software
+authors:
+  - name: "The RAG Hallucination QA Authors"
+year: 2026
+keywords:
+  - large language model
+  - hallucination
+  - retrieval-augmented generation
+  - question answering
+  - Qwen3
+license: MIT
+references:
+  - type: article
+    title: "基于检索增强生成的大模型幻觉抑制研究"
+    year: 2026
+    note: "第七届中国人工智能大赛·大模型幻觉挑战赛，B 级证书"

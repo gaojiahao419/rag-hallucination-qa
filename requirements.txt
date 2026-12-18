@@ -1,0 +1,17 @@
+# 参考复现环境（与论文附录 A 对应）
+# 说明：本仓库当前未包含实现脚本，以下依赖用于拿到源码后复现；版本请按实际环境微调。
+
+# 推理
+vllm>=0.8.0
+transformers>=4.50.0
+torch>=2.4.0
+
+# OpenAI 兼容客户端（若直接用 requests 调 vLLM 接口则可选）
+openai>=1.30.0
+requests>=2.31.0
+
+# 统计与绘图
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Jupyter / data temp
+*.tmp
+*.log
+*.out
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model weights / large artifacts (not in repo)
+*.bin
+*.safetensors
+*.pt
+*.pth
+.llama/
+models/
+outputs/
